@@ -1,0 +1,1 @@
+[{"name": "internal, right category, right key", "sha": "761bd9e11009ab80a6f16517781a4c04d896b877", "ref": "refs/pull/5/head", "tool": "CodeQL", "base_ref": "refs/heads/main", "base_sha": "5e276e75039912146b39b1a203bb1e31282d3691", "door": "internal", "cat": "/language:javascript-typescript", "key": ".github/workflows/codeql.yml:analyze"}]
